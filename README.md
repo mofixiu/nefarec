@@ -4,7 +4,7 @@
 
 Most people's routine lives in a WhatsApp chat, a note or a screenshot from their coach. Workout apps want it typed in again exercise by exercise, and nobody tells you whether your reps are any good. neFaRec takes the routine as it is: paste or screenshot it, check what it read, train it with a set table that remembers last time's numbers, and check your form live with the camera.
 
-**[Download the Android APK](https://github.com/mofixiu/nefarec/releases/latest)** · [Tap through it in your browser](https://mofiyinebo.com)
+**[Download the Android APK](https://github.com/mofixiu/nefarec/releases/latest)** · [Watch the 3-minute demo](https://github.com/mofixiu/nefarec/releases/download/v1.1.1/neFaRec-demo.mp4) · [Tap through it in your browser](https://mofiyinebo.com)
 
 ### Try it in a minute
 
